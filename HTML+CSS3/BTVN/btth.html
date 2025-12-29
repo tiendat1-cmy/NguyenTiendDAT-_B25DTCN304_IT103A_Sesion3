@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+     <title> Bai tap th</title>
+    </head>
+    <body>
+    <form action="http://www.mysever.com" method="POST">
+    <label>Họ và tên: </label>
+    <input type ="text" name="hoten" required/>
+    <br />
+    <label>Ngày sinh đầy đủ: </label>
+    <input type ="date" />
+    <br />
+    <label>Tháng và năm:</label>
+    <input type ="month" />
+    <br/>
+    <label>Thời gian:</label>
+    <input type ="time" />
+    <br/>
+    <label>Giới tính:</label>
+    <input type ="radio" name="giới tính"/>
+    <label>Nam</label>
+    <input type="radio" name="giới tính"/>
+    <label>Nữ</label>
+    <input type="radio" name="giới tính"/>
+    <label>Khác</label>
+    <br/>
+    <label>Email:</label>
+    <input type ="email" name="email"  required/>
+    <br/>
+    <label>Mật khẩu:</label>
+    <input type ="password" min="8" required />
+    <br/>
+    <label> Giới thiệu bản thân:</label>
+    <textarea rows="4" cols="40"></textarea>
+    <br/>
+    <label>Thành phố:</label>
+    <select>
+        <option disabled selected>--Vui lòng chọn thành phố--</option>
+        <option>Hà Nội</option>
+        <option>Ninh Bình</option>
+        <option>Hà Nam</option>
+    </select>
+    <br/>
+    <label>Hình ảnh</label>
+    <button>Chọn tệp</button>không tệp nào được chọn
+    <br/>
+    <label>Sở thích</label>
+    <input type ="checkbox"/>
+    <label>Code</label>
+    <input type="checkbox"/>
+    <label>Chơi game</label>
+    <input type="checkbox"/>
+    <label>Bơi lội</label>
+    <input type="checkbox"/>
+    <label>Đá bóng</label>
+    <input type="checkbox"/>
+    <br/>
+    <label>Tiến độ hoàn thành công việc</label>
+    <input type="range" min="0" max="100"/>
+    <br/>
+    <label>Năm kinh nghiệm</label>
+    <input type="number" min="3" />
+    <br/>
+    <label>Tìm kiếm</label>
+    <input type="search" />
+    <br/>
+    <label>Màu yêu thích</label>
+    <input type="color" value="#000000" />
+    <br/>
+    <button type="button">Hủy</button>
+    <button type="reset">Làm mới</button>
+    <button type="submit">Gửi</button>
+    </form>
+    </body>
+</html>
